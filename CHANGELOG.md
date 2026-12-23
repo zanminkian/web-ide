@@ -1,5 +1,11 @@
 # web-ide
 
+## 0.38.6
+
+### Patch Changes
+
+- 4e7bb24: chore: refresh
+
 ## 0.38.5
 
 ### Patch Changes
