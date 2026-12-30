@@ -1,5 +1,11 @@
 # web-ide
 
+## 0.38.7
+
+### Patch Changes
+
+- af6c574: chore: upgrade vscode
+
 ## 0.38.6
 
 ### Patch Changes
